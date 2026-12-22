@@ -8,6 +8,8 @@
 
 <p align="center">
 <a href="#download">Download</a> ·
+<a href="docs/guides/README.md">Guides</a> ·
+<a href="docs/faq.md">FAQ</a> ·
 <a href="#privacy">Privacy</a> ·
 <a href="https://www.deskito.app/en/space">Website</a> ·
 <a href="https://github.com/deskitoapp">More Deskito apps</a>
@@ -27,9 +29,9 @@
 | Platform | How |
 | :--- | :--- |
 | **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.DataChasky.DeskitoSpace) |
-| **Windows 10/11 (x64)** | [Download the portable ZIP](https://github.com/deskitoapp/space/releases/latest/download/DeskitoSpace-windows-x64-portable.zip) — unzip anywhere and run `DeskitoSpace.exe`. All versions and checksums: [Releases](https://github.com/deskitoapp/space/releases) |
+| **Windows 10/11 (x64)** | [Download the installer](https://github.com/deskitoapp/space/releases/latest/download/DeskitoSpace-windows-x64.msi) (recommended: for your user only, no administrator rights, Start menu entry) · [Portable ZIP](https://github.com/deskitoapp/space/releases/latest/download/DeskitoSpace-windows-x64-portable.zip) — unzip anywhere and run `Deskito Space.exe`. All versions and checksums: [Releases](https://github.com/deskitoapp/space/releases) |
 
-Updating on Windows: download the new ZIP and replace the folder. Your data lives in your user profile, not in the app folder. The Windows build is not code-signed yet: Windows may warn about an unknown publisher on first launch; compare the file with `SHA256SUMS` on the release page.
+Updating on Windows: run the new installer over the old one (or replace the folder of the portable ZIP). Your data lives in your user profile, not in the app folder, and stays when you update or uninstall. The Windows build is not code-signed yet: Windows may warn about an unknown publisher on first launch; compare the file with `SHA256SUMS` on the release page.
 
 ## What it does
 
@@ -61,6 +63,15 @@ When you finish, export everything as a single standalone HTML file with your br
 - The exported HTML tour contains everything inside itself and never connects to any server.
 
 Part of the Deskito family: simple apps that work offline, with no account. Privacy: https://deskito.app/en/privacy/space
+
+## Guides
+
+- [How to create a room or apartment floor plan by walking with your Android phone](docs/guides/en/create-room-or-apartment-floor-plan-by-walking.md)
+- [How to share a 360° virtual tour and floor plan in a single file with no subscription](docs/guides/en/share-360-virtual-tour-floor-plan-in-single.md)
+
+All guides and languages: [docs/guides](docs/guides/README.md) · [FAQ](docs/faq.md)
+
+**Other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
 
 ## Privacy
 
