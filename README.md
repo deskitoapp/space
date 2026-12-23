@@ -22,7 +22,7 @@
 <a href="https://www.deskito.app/en/space">Website</a>
 </p>
 
-<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Space running on Windows 11"></p>
+<p align="center"><img src="assets/windows.png" width="860" alt="Deskito Space running on Windows"></p>
 
 Deskito Space builds a 2D floor plan and a 360° virtual tour while you walk through a home, office or job site with an Android phone. Refine the plan, add notes and your branding, then export one standalone HTML file that clients open in any browser, with no app, no subscription and no server. Plans also export to SVG and DXF.
 
