@@ -35,7 +35,7 @@ Deskito Space builds a 2D floor plan and a 360° virtual tour while you walk thr
 | **Network** | None. Network permissions are removed from the Android app; the exported tour never connects to a server. |
 | **Your data** | On the device, in `.deskitospace` project files. |
 | **Languages** | English and Italian, plus the guides in six languages |
-| **Price** | Free for personal and educational use |
+| **Price** | Free for personal, educational and non-commercial use |
 
 ## Who it's for
 
@@ -159,7 +159,8 @@ All 13 answers: [docs/faq.md](docs/faq.md)
 
 ## License and support
 
-- Free for personal and educational use. Business use: see the [terms](https://www.deskito.app/en/terms) or write to [licenze@deskito.app](mailto:licenze@deskito.app).
+- Free for personal, educational and non-commercial use. Business use requires a commercial license: see [LICENSE.md](LICENSE.md), the [terms](https://www.deskito.app/en/terms) or write to [licenze@deskito.app](mailto:licenze@deskito.app).
+- Not offered in: United States. The free license does not cover use there.
 - Privacy policy: [www.deskito.app/en/privacy](https://www.deskito.app/en/privacy) · details for this app: [privacy and permissions](docs/privacy-and-permissions.md).
 - Questions and feedback: [deskitoapp@gmail.com](mailto:deskitoapp@gmail.com).
 - Source code is not public. This repository hosts the Windows releases, documentation and changelog.
